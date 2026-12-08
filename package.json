@@ -1,0 +1,57 @@
+{
+  "name": "n8n-nodes-fallthere",
+  "version": "0.1.0",
+  "description": "Fallthere nodes for n8n: create rows, tasks, calendar events, companies, documents and messages, and start a workflow when something happens in your workspace.",
+  "license": "MIT",
+  "homepage": "https://fallthere.com",
+  "keywords": [
+    "n8n-community-node-package",
+    "fallthere"
+  ],
+  "author": {
+    "name": "Fallthere",
+    "email": "info@fallthere.com",
+    "url": "https://fallthere.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fibonacciworks/n8n-nodes-fallthere.git"
+  },
+  "type": "commonjs",
+  "scripts": {
+    "build": "n8n-node build",
+    "lint": "n8n-node lint",
+    "lint:fix": "n8n-node lint --fix",
+    "release": "n8n-node release",
+    "prepublishOnly": "n8n-node prerelease"
+  },
+  "files": [
+    "dist"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "strict": true,
+    "credentials": [
+      "dist/credentials/FalltherApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/Fallthere/Fallthere.node.js",
+      "dist/nodes/FalltherTrigger/FalltherTrigger.node.js",
+      "dist/nodes/FalltherMessaggioTrigger/FalltherMessaggioTrigger.node.js"
+    ]
+  },
+  "devDependencies": {
+    "@n8n/node-cli": "^1.4.3",
+    "@types/node": "^26.6.11",
+    "eslint": "^9.29.0",
+    "n8n-workflow": "^3.4.2",
+    "prettier": "^3.10.2",
+    "typescript": "^5.9.3"
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
